@@ -11,3 +11,9 @@ To do for release:
 - Delete backup-bouraka.sh
 
 - Remove vim from Dockerfile
+
+- Delete .git*
+
+- Delete backup-bouraka.sh
+
+- Delete bouraka-media/static/db
