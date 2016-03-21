@@ -8,4 +8,6 @@ To do for release:
 
 - Delete reset.sh
 
+- Delete backup-bouraka.sh
+
 - Remove vim from Dockerfile
