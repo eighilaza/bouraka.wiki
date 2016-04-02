@@ -1,10 +1,10 @@
-Welcome to the bouraka wiki!
+Welcome to the Bouraka wiki!
 
-To do for release:
+With manage-bouraka.sh you can:
+-start-fresh
+-stop
+-start-again
+-restart (basically stop and start-again)
+-update
 
-- Remove debug=True from settings.py
-- Remove vim from Dockerfile
-- Delete backup-bouraka.sh
-- Delete .git*
 
-With manage-bouraka.sh you can start-fresh, stop, start-again, restart and update Bouraka
